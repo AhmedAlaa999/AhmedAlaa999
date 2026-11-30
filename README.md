@@ -3,6 +3,6 @@
 
 <img src="./assets/footer.svg" width="100%" alt="footer"/>
 
-<sub>made with &lt;3</sub>
+<made with &lt;3
 
 Check My Web :) > [mytime-sand.vercel.app](https://mytime-sand.vercel.app)
