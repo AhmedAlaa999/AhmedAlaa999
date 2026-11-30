@@ -8,4 +8,4 @@
 
 <img src="./assets/footer.svg" width="100%" alt="footer"/>
 
-<sub>made with &lt;3 and <a href="https://github.com/YOUR_USERNAME">open source</a></sub>
+<sub>made with &lt;3 and <a href="https://github.com/AhmedAlaa999">open source</a></sub>
