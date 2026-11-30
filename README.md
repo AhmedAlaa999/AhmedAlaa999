@@ -1,8 +1,7 @@
 
 ```txt
 > hi. i'm Ahmed.
-> i build things, teach things, and break things (on purpose).
-> trying to find my self
+> i build things and break things (on purpose).
 ```
 
 <img src="./assets/footer.svg" width="100%" alt="footer"/>
