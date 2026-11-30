@@ -2,7 +2,7 @@
 ```txt
 > hi. i'm Ahmed.
 > i build things and break things (on purpose).
-> Check : https://ahmedalaa999.itch.io/
+> Check out my [itch.io page](https://ahmedalaa999.itch.io/)
 ```
 
 <img src="./assets/footer.svg" width="100%" alt="footer"/>
