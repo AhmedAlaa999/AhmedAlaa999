@@ -2,6 +2,7 @@
 ```txt
 > hi. i'm Ahmed.
 > i build things and break things (on purpose).
+> Trying to achieve my dream goals
 ```
 
 <img src="./assets/footer.svg" width="100%" alt="footer"/>
