@@ -1,9 +1,8 @@
 
 ```txt
-> hi. i'm your_name.
+> hi. i'm Ahmed.
 > i build things, teach things, and break things (on purpose).
-> currently: working on [your project]
-> based in: [your city]
+> trying to find my self
 ```
 
 <img src="./assets/footer.svg" width="100%" alt="footer"/>
